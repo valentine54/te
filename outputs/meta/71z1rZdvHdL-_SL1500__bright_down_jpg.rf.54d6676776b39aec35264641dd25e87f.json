@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "adp41-12_s4.5",
+    "polarity": "bin",
+    "psm": 4,
+    "mean_conf": 29.2,
+    "words": 84,
+    "full_text": "CIVETRIVINCUivoorULIMCARICIDTLNELADRILALCUnvoorULUnch,:\n\nMNECROSPOLE, HAGHESIM SULFATE;                          Np\n-HPHENOXYETHANOL,CAPRYLVLHETHICONE        3\n(a SRILTRBEAEIATE/SOSTEARATEFICOSHNDIOATE,.\nGOECHIETRIETHOKYCAPRYLYLSICANE::                           M4\n-PRIHEXLGLYCERI,DISODIUMEDTA,CHONDRUS;                  iA\nUSEXTRACT,TRIGACI,TTANUMDIONDE:           Os\nNa CHROMIUNQNDEGREENS\nOOESULTRARARIES,\nesatins800-480-4812;\nbene Gialcollect219:273-8755:                             O\n-yawfeulrogena.c com:                     0)\naleiKorea:                              ;              NO)\nSebutedbys:\n\nTASOL2JORNSON CONSUMERINC..\n'saman,W08558OJ8JCL2018\n\nc\na,\n+\nfey      ,\noS  '  ,\n-   a s\n8  '   t    4\neT\nv4 ar  a   ha\nl  a   omg   Lal\nk        a  my  ni    .\n-  A\n-            l '    t\nlook    4\n.       1  :      .\nj\n\ni\nI\n-\nry\ni\n.    e\n'\nt\nSS\n\n"
+  },
+  "ingredients_block_guess": "mnecrospole, haghesim sulfate; np\n-hphenoxyethanol, caprylvlhethicone 3\n(a SRILTRBEAEIATE/SOSTEARATEFICOSHNDIOATE,.\nGOECHIETRIETHOKYCAPRYLYLSICANE:: M4\n-PRIHEXLGLYCERI,DISODIUMEDTA,CHONDRUS; ia\nUSEXTRACT,TRIGACI,TTANUMDIONDE: os\nna chromiunqndegreens\nOOESULTRARARIES,\nesatins800-480-4812;\nbene Gialcollect219:273-8755: o\n-yawfeulrogena.c com: 0)\naleiKorea:; NO)\nSebutedbys:"
+}

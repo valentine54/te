@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "adp51-14_s5.5",
+    "polarity": "bin",
+    "psm": 11,
+    "mean_conf": 39.4,
+    "words": 41,
+    "full_text": "'To' Iearn:more:about-our: products: and\n\ningredients,  Visit WWW vanicream. com:\n\nslop Officiol Vanicream:\n\nPHARMACEUTICAL SPECIALTIES;:INC...\n\nRoch pester, MNS5901-\n\nUe\n\n325-8232...\n\ntedmateno\n\na;  wee:  de. in: USA' with select: US: and impor\n\ni Noneioont BO 'tadenark, ortegistered. tademack,of\n\nnies   ANG\n\nical Specialties, INEZInIho'USorolber:coun\n"
+  },
+  "ingredients_block_guess": "slop officiol Vanicream: pharmaceutical specialties; :INC... roch pester, MNS5901- ue 325-8232... tedmateno a; wee: de. in: USA' with select: US: and impor i noneioont bo 'tadenark, ortegistered. tademack, of nies ang ical specialties, INEZInIho'USorolber:coun"
+}

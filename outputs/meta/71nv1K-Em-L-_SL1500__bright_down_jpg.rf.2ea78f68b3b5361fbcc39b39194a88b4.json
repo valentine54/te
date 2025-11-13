@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "inv_otsu_s3.5",
+    "polarity": "bin",
+    "psm": 11,
+    "mean_conf": 36.8,
+    "words": 62,
+    "full_text": "naturalconditioner\n\n-\n\nthy\n\nds\n\nGEes:\n\nsD\n\nINGREDIENTS:         Water,\n\nSodium\n\nCocoyl\n\nsethionate,CocamidopropylBetaine,Sodium\n\nLauroamphoacetate\n\nSodiumMethylCocoyl\n\nTaurate, SodiumLaurylGlucosideCarboxylate,\n\nauryiClucoside,SodiumCocoylGlutamate,\n\nAcrylates Copolymer,Coco-Glucoside, Glyceryl\n\nGleate,\n\nCaprylihydroxamic\n\nAcid,      Glyceryl\n\nCapryiate,Glycerin,GlycolDistearate,Laure\n\nSalviaOfficinalis(Sage)Oll,Prunus Persica\n\n(Peach)    Kernel\n\nOil,RosmarinusOfficinalis\n\n(Rosemary)LeafOll,MelateucaAlternifolia (Tea\n\nTree)   LeafOit,\n\nSodium    PCA,\n\nD-Panthenol,\n\nHydrolyzed CornProtein,HydrolyzedWheat\n\nProtein HydrotyzedSoyProtein, Nardostachys\n\nSatamansi(Spikenard)RootOil, Simmiondsia\n\nChinensis Qojoba)SeedOil.\n\nSAFETYINFORMATION:Forexternaluseonty:\n\nAvoidcontactwiththe eyes.Pleaserecycleafter\n\nfo\n\nFong)\n\neNorey\n\nSee    aern\n\nas)\n\naw,\n\niN\n\n.\n\ne\n\nNe\n\n)\n\nAy\n\n(a\n"
+  },
+  "ingredients_block_guess": "sodium cocoyl sethionate, cocoamidopropylbetaine, sodium lauroamphoacetate sodiummethylcocoyl taurate, sodiumlaurylglucosidecarboxylate, auryiclucoside, sodiumcocoylglutamate, acrylates copolymer, coco-glucoside, glyceryl gleate, caprylihydroxamic acid, glyceryl caprylate, glycerin, glycoldistearate, laurel SalviaOfficinalis(Sage)Oll, prunus persica (Peach) kernel oil, rosmarinusofficinalis (Rosemary)LeafOll, melateucaalternifolia (Tea Tree) leafoit, sodium pca, d-panthenol, hydrolyzed cornprotein, hydrolyzedwheat protein hydrotyzedsoyprotein, nardostachys Satamansi(Spikenard)RootOil, simmondsia chinensis Qojoba)SeedOil. SAFETYINFORMATION:Forexternaluseonty: avoidcontactwiththe eyes.Pleaserecycleafter fo Fong) enorey see aern as) aw, in . e ne ) ay (a"
+}

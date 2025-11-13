@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "otsu_s3.5",
+    "polarity": "bin",
+    "psm": 6,
+    "mean_conf": 30.5,
+    "words": 37,
+    "full_text": "qredients                     ON,\njater,Honey,        (,    Fe    )\nhamomile Extract, .        (G rn,        w  y\nran Panthenol            SS  aN      i ee  4\ncOnutQi             Y                 x\nun Oil Linaloo\nvineAleoho\neny,fetOelloh\nYlBenag   '\nSine     ate,\nNaturalAnti-frizzFormula,Suitable\nForAllHairTypes\neee\nae\nNet'50ML/1.7,2\n"
+  },
+  "ingredients_block_guess": "qredients on, jater, honey, (, fe )\nhamomile extract, . (G rn, w y\nran panthenol ss an i ee 4\nconutqi y x\nun oil linalool\nvinealeoho\neny,fetOelloh\nylbenag '\nsine ate,\nnaturalanti-frizzFormula,Suitable\nforallhairtypes\neee\nae\nNet'50ML/1.7,2"
+}

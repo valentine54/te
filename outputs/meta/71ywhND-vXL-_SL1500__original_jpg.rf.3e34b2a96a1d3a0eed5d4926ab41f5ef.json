@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "adp51-14_s3.5",
+    "polarity": "bin",
+    "psm": 6,
+    "mean_conf": 22.5,
+    "words": 65,
+    "full_text": "condifioner,formulated:with silk Protein.and,NeemOi,\nreduces.frizz,restores,moisture.and.smooths:dry-hair.cutides\nlo'create-abrilliant,shine:Nutrientrichbutters:condition hair\nwihoutweighingitdownforbouncy,healthy.curls\nMler:shampooingwithCURL.8:SHINE.SHAMPOO,opply\ngenetously and-combthrough.for.even:distribution:Leave'in\nof.3'minutes.:Rinse,Styleas:desired\nCoconut             Silk              Neem\nOil              Protein        Oil\nHydrates.and           Smooths:hair            Controlsfrez\nprotects.hair              for'a'soft;;.,-while;adding\nwhilshelpingto               silky'feel          brilliantshine\nreducebreakage\nIngredients                                          .\nalesCetsaryl'Alcohol;:Caprylic/Coy           do,:CocesNuss\n,,Caprylic/Caprie-Triglyceride,\nselOil,CetyAlechol,Stoaryl.Aleohol,,Behentrimonium Chloe\nNooBorkednearkii Skeo)Butter,Fragrance (Essentc eProp\nSonahiol,-HinkseeotJuico,HydrolyzedVegetableProtein.Fr\nUsicba).SeedwsROse-Sinensis'Flowar:Extract,Simmondsio.1,\nArediachte.(N Oil, MangiferaIndica(Mango) Seed ButedO8\nPanhanol;Soaee2009.Oll)Brassica:Campestris (Rapesoed) Glygeria\nWVegetoble)Givere  saa  HydrolyzedSilk, Tocopher  Trlht\nCirte,CariviyyaroS219(Soybean)'Oil;:Hydroxyethylcallulos,\nCetihedOioeaeoenenisAcid\nNevialtigration:eorediont.YFair.Trade:Ingrediont\nWinitatonoccineyrey.Vary.incolor.andconsistency\nTeiedonganegecomtinueUse\nConciente forfour.genorations:Novor.onanimals.\ne'with.aminimumof.25%post-consumorresin\n                      .    1\nyy,\noe               a\n"
+  },
+  "ingredients_block_guess": "alesCetsaryl'Alcohol; :Caprylic/Coy do, :CocesNuss,, Caprylic/Caprie-triglyceride, seloil, cetyalechol, Stoaryl.Aleohol,, behentrimonium chlo nooborkednearkii Skeo)Butter, fragrance (Essentc eprop Sonahiol, -HinkseeotJuico, HydrolyzedVegetableProtein.Fr Usicba).SeedwsROse-Sinensis'Flowar:Extract, Simmondsio.1, Arediachte.(N Oil, MangiferaIndica(Mango) seed ButedO8 Panhanol; Soaee2009.Oll)Brassica:Campestris (Rapesoed) glygeria WVegetoble)Givere saa hydrolyzedsilk, tocopherol trlht cirte, CariviyyaroS219(Soybean)'Oil; :Hydroxyethylcallulos, cetihedoioeaeoenenisacid Nevialtigration:eorediont.YFair.Trade:Ingrediont Winitatonoccineyrey.Vary.incolor.andconsistency teiedonganegecomtinueuse conciente forfour.genorations:Novor.onanimals. e'with.aminimumof.25%post-consumorresin . 1 yy, oe a"
+}

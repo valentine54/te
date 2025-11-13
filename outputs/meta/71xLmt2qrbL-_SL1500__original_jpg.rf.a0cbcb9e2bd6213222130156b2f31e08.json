@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "inv_otsu_s5.5",
+    "polarity": "bin",
+    "psm": 6,
+    "mean_conf": 20.4,
+    "words": 51,
+    "full_text": "mautwlas oA  Sw,. ait Swe:wses,w Cee ows, et aataaes FeeON,weee\nDermatologisttested\n\nDrugFacts\n\nActiveingredient                                          Purpose\n\nAluminum.zirconiumtetrachlorohydrex.gly:20,0%                Antiperspirant\n\nUsereducesunderarmwetness\n\nWarnings                               Me,\n\nForexternaluseonly                      we\n\nDonotuseonbrokenskin                                                                             60\n\neStopuseifrashorirritationoccurs\n\neAskadoctorbeforeuseifyouhavekidney'disease\n\nKeepoutofreachofchildren.Ifswallowed,getmedical\nhelporcontactaPoisonControlCenterrightaway               ow\n\n    E\n\nDirectionsapplytounderarmsonly\n\ninactive ingredients              CID15atey\nyclopentasiloxane,StearylAlcoho        1      ee\n\nBenzoate,PPG-14ButylEther,PhenylTrimethicone       s\n\nPetrolatum,HydrogenatedCastorOil,Parfum(Fragrance),)\n\nTalc,PEG-40HydrogenatedCastorOil,Silica,Sodium                             oO\n\nstarchOctenylsuccinate,BenzylBenzoate,Citronellol,(isssss--eeee\n\nCoumarin,Geraniol,HexylCinnamal,Isoeugenol,f-\n\nLimonene,Linalool.24932                                                                   CD\n\nQUESTIONS21-888-8MITCHUMM-F:7AM-6PMEST         Sg\n\n2018REVLONCONS.PROD.CORP:;N.Y:,NY.10004\n\nMADEINU,S.A:215656-473657-51e          Om\n\nwww.Mitchum.com\n"
+  },
+  "ingredients_block_guess": "yclopentasiloxane, stearylalcoho 1 ee benzoate, ppg-14ButylEther, phenyltrimethicone s petrolatum, hydrogenatedcastoroil, Parfum(Fragrance), ) talc, peg-40HydrogenatedCastorOil, silica, sodium oo starchoctenylsuccinate, benzoylbenzoate, citronellol, (isssss--eeee Coumarin, Geraniol, HexylCinnamal, Isoeugenol, f- Limonene, Linalool.24932 cd QUESTIONS21-888-8MITCHUMM-F:7AM-6PMEST sg 2018REVLONCONS.PROD.CORP:; N.Y:, NY.10004 MADEINU, S.A:215656-473657-51e om"
+}

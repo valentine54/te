@@ -1,0 +1,268 @@
+filename,ground_truth,prediction,cer,mean_conf
+img001.jpg,"""Water, Glycerin, Isohexadecane, Dimethicone, Lactic Acid, Sodium Lactate, Isopropyl Isostearate, Sodium Polyacryloyldimethyl Taurate, Stearyl Alcohol, Niacinamide, Cetyl Alcohol, Panthenol, Behenyl Alcohol, Dimethicone, Fragrance, PEG-100 Stearate, Cetearyl Glucoside, Cetearyl Alcohol, Stearic Acid, Sodium Benzoate, Palmitic Acid.""",Questions2.1-000-94-197; wwwsecetcom O2026: W.pg.e aa,0.9341317365269461,25.5
+img002.jpg,"""Dimethicone, Dimethicone/Vinyl Dimethicone Crosspolymer, Isododecane, Caprylyl Methicone, Silica, Isopropyl Lauroate, Dimethicone Crosspolymer, Polymethylsilsesquioxane, HDI/Trimethylol Hexyllactone Crosspolymer, 1,2-Hexanediol, Caprylyl Glycol, Capryloyl Glycerin/Sebacic Acid Copolymer, Tocopheryl Acetate, Calendula Officinalis Extract, Triethoxycaprylylsilane, Titanium Dioxide (CI 77891), Iron Oxides (CI 77491, CI 77492, CI 77499).""","DMETHICONE, DIMETHICONENINYLDIMETHICONE CROSSPOLYMER, ISODODECANE CAPRYLYL METHICONE, SILICA, SOAMYL LAURATE, DIMETHICONE CROSSPOLYMER POLYMETHYLSILSESQUIOXANE L HOVTRIMETHYLOLHEXYLLACTONECROSSPOLYMER 12-HEXANEDIOL, CAPRYLYL GLYCOL CAPRYLICICAPRICTRIGLYCERIDE, TOCOPHERYL y ACETATE, LAVANDULASTOECHASEXTRACT,; TRIETHOXYCAPRYLYLSILANE TITANIUMDIOXIDE(CI f 77BM), IRONOXIDES(C1774N, CA77492, C177499) ' . e 7, a",0.8177676537585421,25.1
+img003.jpg,"""Active: Salicylic Acid 2%; Inactive: Water (Aqua), Glycerin, Sodium C14-16 Olefin Sulfonate, Cocamidopropyl Hydroxysultaine, Betaine, Sodium Chloride, Cucumis Sativus(Cucumber) Fruit Water, Sodium Hyaluronate, Centella Asiatica Extract, Mapighia Emarginata (Acerola) Fruit Extract, Sodium Benzoate, Butylene Glycol, Potassium Sorbate, Caprylyl Glycol, 1,2-Hexanediol, Sodium Hydroxide, Citric Acid, Ethylhexylglycerin, Phenoxyethanol""","SodiumC14 16 OlefinSulfonate, Cocamidopropyt Hydroxysultaine, Betaine, SodiumChloride, Guctigs: CentellaAsiaticaExtract, Malpighia Emarginata, : (Acerola)FruitExtract, SodiumBenzoate, ., ButyleneGlycol, Potassium Sorbate, Cepyty Geo 1, 2-Hexanediol, SodiumHydroxide, CitricAcid; Ethylhexylglycerin, Phenoxyethanol Mi 02105 1",0.36091954022988504,24.9
+img004.jpg,"""Water, Sodium Cocoyl Isethionate, Cocamidopropyl Betaine, Sodium Lauroamphoacetate, Sodium Methyl Cocoyl Taurate, Sodium Lauryl Glucose Carboxylate, Lauryl Glucoside, Sodium Cocoyl Glutamate, Acrylates Copolymer, Coco-Glucoside, Glyceryl Oleate, Caprylylhydroxamic Acid, Glyceryl Caprylate, Glycerin, Glycol Distearate, Laureth-4, Salvia Officinalis (Sage) Oil, Prunus Persica (Peach) Kernel Oil, Rosmarinus Officinalis (Rosemary) Leaf Oil, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Sodium PCA, D-Panthenol, Hydrolyzed Soy Protein, Hydrolyzed Wheat Protein, Hydrolyzed Rice Protein, Nardostachys Jatamansi (Spikenard) Root Oil, Simmondsia Chinensis (Jojoba) Seed Oil.""","tsethionate, CocamidopropylSetaine, Sodium
+Lauroamphoacetate, SodiumMethylCocoyl
+Taurate, SodiumLaurylGlucosideCarboxylate, LaurylGlucoside, SodiumCocoyiGlutamate
+AcrylatesCopoltymer, Coco-Glucoside, Gtyceryl
+Oleate, CaprylhydroxamicAcid, Glyceryl
+Capryiate, Glycerin, GlycolDistearate, Laureth-4
+SalviaOfficinalis(Sage)Oil, PrunusPersica
+(Peach)KernelOil, RosmarinusOfficinalis
+(Rosemary)LeafOll, MelaleucaAlternifolia(Tea
+Tree)LeafOil, SodiumPCA, D-Panthenol
+HydrolyzedCornProtein, HydrolyzedWheat
+Protein, HydrotyzedSoyProtein, Nardostachys
+Jatamansi (Spikenard) Root Oil, Simmondsia",0.17138599105812222,12.6
+img005.jpg,"""Water, Cocamidopropyl Betaine, Sodium Cocomphoacetate, Glycerin, Coco-Glucoside, Panthenol (Vitamin B5), Tocopheryl Acetate (Vitamin E), Banbusa Arundinacea Stem Extract, Sodium Hydroxide, Sodium Benzoate, Sodium Citrate, Xanthan Gum, Heliotropine, Phenoxyethanol, Polyquaternium-10, Acrylates/C10-30 Alkyl Acrlate CrossPolymer, Citric Acid, Sodium Chloride, Sodium Cocoamphoacetate, Making Fragrance""","INE BLYCERIN, COCO-GLUCOSIDE, PANTHENOL(VITAMINB5), TOCOPHERYLACEIATE(( BAMBUSAARUNDINACEASTEMEXTRACT, SODIUM HYDROYIDE, SOOIUM OVTRATE, XANTHANGUM, HELIOTROPINE, PHENOXYETHANOL, POL aNVAN- ACRYLATES/C10-30ALKYLACRYLATECROSSPOLYMER, CITRICACID, SODAIM SODWMCOCOAMPHOACETATE, MASKINGFRAGRANCE Distributedb a9 0 GaldermaLaboratories, L.P eee 0-0 FortWorth, TX76177USA; Nitredemarksare-thepropertyoftheir respectveowners, C.-eed a EE WatesGermany; 18) cetephilcom Co",1.0199004975124377,11.0
+img006.jpg,"""Active: Octinoxate 7.5%, Octisalate 2.5%, Octocrylene 2.5%, Zinc Oxide 6.9%; Inactive: Water, Isohexadecane, Glycerin, Niacinamide, Panthenol, Camellia Sinensis Leaf Extract, Tocopheryl Acetate, Aloe Barbadensis Leaf Extract, Cyclopentasiloxane, C13-14 Isoparaffin, Steareth-21, PEG/PPG-20/20 Dimethicone, Laureth-7, Stearyl Alcohol, Behenyl Alcohol, Cetyl Alcohol, Disodium EDTA, Polyacrylamide, Polyethylene, Ethylhexylglycerin, Polymethylsilsesquioxane, Triethoxycaprylylsilane, DMDM Hydantoin, Iodopropynyl Butylcarbamate""","Water, isohexadecane, glycerin, niacinamide, panthenol, camellia sinensis leaf extract, tocopheryl acetate, aloebarbadensisleafextract, tasiloxane, C13: 14 isoparaffin steareth 21PEG/PPG- 20/20'dimethicone, laureth: 7, steareth: 2; stearylalcohol, behenyi, cotyl: alcohol, disodiumEDTA, polyac ide, polyeth, oleth- 3 phosphate polymethyisi ioxane, triethoxy lane, DMDM: hydaritoin, lodopropynyl butyicarbamate (Questionsorcomments1-200-285-5170 mn au POC ERGAMBLE,, uf ns OH: 45202 I wet iat",0.5635673624288425,31.4
+img007.jpg,"""Cyclopentasiloxane, Stearyl Alcohol, C12-15 Alkyl Benzoate, PPG-14 Butyl Ether, Phenyl Trimethicone, Petrolatum, Hydrogenated Castor Oil, Parfum (Frarance), Talc, PEG-40 Hydrogenated Castor Oil, Silica, Sodium Starch Octenylsucinate, Benzyl Benzoate, Citronellol, Coummarin, Geraniol, Hexyl Cinnamal, Isoeugenol, Limonene, Linalool. 249322""","m, HydrogenatedCastorOil, Parfum(Fragrance), (iaaassssssss oS)
+40HydrogenatedCastorOil, Silica, Sodium Oo",0.7683284457478006,21.4
+img008.jpg,"""Water (Aqua), Mineral Oil, Caprylic/Capric Triglyceride, Propylene Glycol, Dimethicone, Polyquaternium-32 (And) Paraffinum Liquidum (And) PPG-1 Trideceth-6, Phenoxyethanol, Ethylhexylglycerin, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Olea Europaea (Olive) Fruit Oil.""",FINUMLIQUIDUM (AND) Pred,0.9630996309963099,22.3
+img009.jpg,"""Water, Honey, Chamomile Extract, Glycerin, Panthenol, Coconut Oil, Cinnamon Leaf Oil, Geranium Oil, Linalool, Citronellyl Alcohol, Hydroxycitronellol, Benzyl Benzoate, Lysine.""","lf
+cA
+oNV, 7) Q, Xe g% da) os
+o s2
+e7 a
+YN .
+Ly g Te, s : Dd)
+Zz.
+sed
+go Beef
+Seisehe; 2SS
+Fk SSSA;, 4",0.8418079096045198,21.8
+img010.jpg,"""Water (Aqua), Caprylic/Capric Triglyceride, Disopropyl Sebacate, Glycerin, Cetearyl Alcohol, Cetyl Alcohol, Ceteareth-20, Cocos Nucifera (Coconut) Oil, Coffea Arabica (Coffee) Seed Extract, Helianthus Annuus (Sunflower) Seed Oil, Polyquaternium-7, Stearyl Alcohol, Behenyl Alcohol, Carbomer, Disodium EDTA, Sodium Hydroxide, Phenoxyethanol, Benzoic Acid, Fragrance (Parfum).""","utiticalojuntocon Olleopropy).Sebacate, Glyoerin, Cotsaryt: Catyl'Alcohol, Coteeretir20, Cocos:Nucilen: Coflea:; Arabica (Coflee)SeedExtract, nus SeedO, 7, Steesyl Aicohol, BehenylAicohol, EDTA, GodlumHydroxide, Oleodhiensae Acid, DehydrosceticAcid, -S sO. e6 a atI Fas fe i ) v Te ote eIOy Wes as we Hage mS Zi ie Mt",0.6356382978723404,10.2
+img011.jpg,"""Water, Glycerin, Cetearyl Alcohol, Petrolatum, Niacinamide, Theobroma Cacao (Cocoa) Seed Butter, Stearic Acid, Dimethicone, Hydrogenated Vegetable Oil, Ceteareth-20, Stereth2, Fragrance, Acrylates Crosspolymer, Hydroxyacetophenone, Butyrospermum Parkii (Shea) Butter, Jojoba Esters, Sodium Hydroxide, Arginine,  Caprylyl Glycol, Tocopheryl Acetate, Phenoxyethanol, Coumarin, Linalool, Caramel.""","rleasevisitj jorgens.corm/patents todetermineif With theproductfpr protectedbyanyUSpatents. daily goein, (20%) Leow Ay ll BK 1910028270 TUBE",0.830379746835443,31.8
+img012.jpg,"""Water/EAU, Sodium Lauryl Sulphate, Cocamidopropyl Betaine, Fragrance/Parfum, Niacinimide, Sodium Chloride, Sodium Citrate, Sodium Xylenesulfonate, Benzyl Alcohol, Sodium Benzoate, Citric Acid, Glycol Distearate, Hydroxypropyl Methylcellulose, Disodium EDTA, Panthenol, Methylchloroisothiazolinone, Methylisothiazolinone, Yellow 5, Red 33""","ACAMBLEINC, SS TORONTO, ONMSW1C5 3, A a M) PeG ce a Qa PLASTICPLASTIC",0.911504424778761,16.1
+img013.jpg,"""Polybutene, Hydrogenated Polyisobutene, Diisostearyl Malate, Microcrystalline Wax, Synthetic Wax, Polyglyceryl-2 Triisostearate, Hydrogenated Styrene/Isoprene Copolymer, Triacontanyl PVP, Butyrospermum Parkii (Shea) Butter, Theobroma Cacao (Cocoa) Seed Butter, Euphorbia Cerifera (Candelilla) Wax, Cocos Nucifera (Coconut) Oil, Copernicia Cerifera (Carnauba) Wax, Glyceryl Caprylate, Tocopheryl Acetate.""","POLYBUTENE, HYDROGENATEOPOLYISOBUTENE, DISOSTEARY.MALATE, MICROCRYSTALLINEWAX, SYNTHETISWAKFOLYGLYCERYL2TRIISOSTEARATE, HYDROGENATE: eAeeeeCOROLYMER, HEABUTTER, THEOBROMA CAGAG(COCOAYSEED SuTTeR. EVPHORBIACERIFERA(CANDELILLA)WAX, CoGces RUGIEERA(COCONUD OIL, COPERNICIA CERIFERA(CARNAUBA)WAX, GLYCERY1.CAPRYLATE, TOCOPHERYLACETATE. 840797166882 checklocalrecyclingguidelines stayiti.com Madein China",0.8962962962962963,21.8
+img014.jpg,"""Hydrocolloid (Cellulose Gum, Polyisoprene, Polyisobutene)""","Hydrocolloid(CelluloseGum, Polyisoprene, Polyisobutene) Hydrocolloide(Polyisobutene, Polyisoprene, GommeCellulosique) ManufacturedforRael, IncLos.Angeles, CA:90012:MadeinKorea",2.0847457627118646,10.2
+img015.jpg,"""Water, Cocamidopropyl Betaine, Glycerin, Sodium Methyl Cocoyl Taurate, Decyl Glucoside, Cellulose, Sodium Chloride, Acrylates/(C10-30) Alkyl Acrylate Crosspolymer, Phenoxyethanol, Caprylyl Glycol, PEG-80 Sorbitan Laurate, Sodium Hydroxide, Fragrance, 1,2-Hexanediol, Butylene Glycol, PEG-16 Soy Sterol, Tropolone, Glycine Soja (Soybean) Protein.""","SodiumHydroxide, Fragrance, 1, 2-Hexanediol, ButyleneGlyco,",0.8357348703170029,47.6
+img016.jpg,"""Water (Aqua), Isopropyl Myristate, Cetearyl Alcohol, PVP, Argania Spinosa Kernel Oil, C13-14 Isoparaffin, Ceteareth-20, Laureth-7, Polyacrylamide, Phenoxyethanol, Caprylyl Glycol, Fragrance (Parfum).""","bf; foetapgesr re
+- oewae 33 pVereTe
+8 6 ws o AS a the taerf z Pan e Sete LAS 5 : Pie,, porte : ni (. ats j- oi+ uy ' ng ne iy Abafy es, ah' .
+1 he ' Ty sobs Pee NS ) ae woe CO
+., . ' pce ost ., - a ayn aN tonne telat aXe aindJaen eae; NaS :
+. hal t Yoho LORENe ma a . ad Fone NI aie ee
+t dct eo 4 aC 4 we Wwe ey serie nt x ts neil ge xis z
+a fs Bek aioe. Ty Se Abed uve te) % .
+:; eye OVASGary OY LEGAESPA.S NfeYRMe SSA Y
+: Y - an a ayy Sota a) u e Xe ie 1
+weekly FAeCMIERCKEORRECS Fyn, ' F - 7 4 ay; ee; S
+e V4 lowes fsa ere7YY x 4 . ed mee, eh As sx, I ot) cesng, 44 - - ee oy . Py baal ws/
+5 Aassplecther ster aes eo rite Rated Me a
+TOlTLiye Nobpuhps sg aerer fahusaha Cem o - ate
+7 25 is . Y paves al tat ' fii eae Oiatageaas's nn -aad y eet .
+MS PVetahOyaW shegateeatae Caerwronec Berens Myenteahey-; Lede 7 eyeN wales wd cl : 7s. I ones y - s Y Y : :
+'; COMTI i, a i AS oe i spi FY t w re) aed I. lie .
+y 7 olde: aa Setyn 0S talgey' . A, yee eye wats
+Peatiaty i eet rel a One a Lyths wh ipa SANG cone 4, 2 : . Geel: j;; 1% Staaptae te hmey aaa oy
+At . pee eleeate eu R
+- STSEOF weed: Vpves pier%4 AN xe des wth ae y; on cae : )
+- . an - b, a7, L . it i, Viet Aen tae beet mae) ive . Ae. Spslacieie rae ene 7 ar SAS AS ihe
+. tw 3 ny Ease SAS atueris ) .
+an 7, . s .; BINT s, Pad
+are edA74 Oeste . coed - Neeweee 84 : es 7
+Cenedes Lak ees Fm4 Tareas Babe : .
+Al a shecrlaheruerie: RNs baceXe mon ene One
+8, s a o - - s 3 : Ge, : oamm
+. . - . . % (n,po'e aw ne ; wee . oe)
+dyes ne; aCe i a ey SEmhaShthe ey set fh
+Kel Git ii puecadNes ee ears Uc - yes 1 UE Oh )
+TORine :; WN r, CrateTat, Fa fe :
+nneirceicnies: RANE ecorusteehyCaRISOKTIN ww Ae . a teleost 2 oa as i :
+LOE ready ont - wey pteprieoybet rales on ohne oS
+. wo Aue q ye nen ever PAE SOTO
+a Cie nega mite gan WON chs ofa 4 COTA Zak vt .
+1opeatly KpaOcneTe at VOrsee tected ant
+AA Kee i rig ' CAMS bbsghstl ay, wkohahee : oe
+) aees CPOE P vA ' ORINTtalteaAey . LS Ne i ae
+Leite CARON . a t.4y wen ty presser tos
+3 : ilenyteatltL SCOR: tole% . (s
+aie ren aaiantenShaeee he NE Ned
+aerdlaihhekeca ey on
+, . : nee oo ' rede
+-t Hy COeyrn,Waoe reat oe, wyarSes - . oO
+fasulhe wedded yi nRaUCtanS ree
+iy woud J. . ie I a2 ares 4 n getbbS roe er
+toate a a ite wag Bn '
+7 4 ys t de it 1 - ( - CUES
+. ' ro . ' : . ate mobi ;
+wt os Coin wT t a ray x yy eog 1 wee hoMt , : ) res ron wt aN ves i '; . -
+7 . 'e
+, ; . s
+: ', tos ae ,
+trig1hs
+,
+ca , :
+Co :: ; NA Pa
+. . ,
+: . . , '
+tooalds ; .
+aris ae : ws :
+i o len an eos ape +o
+: rea, Abc
+.",11.661691542288557,22.7
+img017.jpg,"""Active: Avobenzone 3.0% Homosalate 9.0% Octisalate 5.0% Octocrylene 7.0%; Inactive: Water (Aqua), Glycerin, Polyglyceryl-3 Distearate, Bismuth Oxychloride, Niacinamide, Aluminum Starch Octenylsuccinate, Trehalose, Silica, Panthenol, Sodium Hyaluronate, Squalane, Aloe Barbadensis Leaf Juice, Glyceryl Stearate Citrate, Cetearyl Olivate, Sorbitan Olivate, Stearyl Caprylate, Stearic Acid, Palmitic Acid, Dimethicone, Cetearyl Alcohol, Stearyl Heptanoate, Polyacrylate-13, Polyisobutene, Polysorbate 20, Ethylhexyl Hydroxystearate, Sorbitan Isostearate, Triethoxycaprylylsilane, Acrylates/Polytrimethylsiloxymethacrylate Copolymer, Caprylyl Glycol, Ethylhexylglycerin, Potassium Sorbate, Phenoxyethanol, Disodium EDTA, Sodium Benzoate, Citric Acid""","Water(Aqua), Glycerin, Polygl -3Distearate; Bismuth Niacwnamide, AluminumStarch Octenysuocinae, Tretialose, Slica, Pankhendl, Sodium Hyaluronate Squalane, AloeB: sLeafJuice; GiycerylSlearate-Citrate, CetearylOlvate, SorbitanOlvale, StearylCapyate, Search, Palmitic:Acid, Dimethicone, Cetearyl Alcohol, StearyH ale, 13, Polyisobutene, Polysorbate 20, Ethyihexytt yslearale, Sorbitan Isostearate: Tie jane, AcryfatesPolyimethysionjethacrycteCopohnmer, CaprylGhe, Ethyihexyiglycerin, PotassiumSorbate, Pheno: :DisodiumEDTA, Sodium rane Benzoate, Citric.AcidMayContain:lron.Oxides(CI 77491, (177492, C177499) Questionsorcomments71-888-315-9814 elfcosmetics.comHelfskin",0.47523427041499333,31.3
+img018.jpg,"""Water, Glycerin, Urea, Cetearyl Alcohol, Glyceryl Glucoside, Cyclomethicone, Sodium Lactate, Butyrospermum Parkii (Shea) Butter, Caprylic/Capric Triglyceride, Methylpropanediol, Octyldodecanol, Dicaprylyl Ether, Tapioca Starch, Glyceryl Stearate SE, Hydrogenated Coco-Glycerides, Arginine HCL, Sodium PCA, Dimethiconol, Lactic Acid,Chondrus Crispus (Carrageenan), Carmitine, Ceramide NP, Mannitol, Serine, Sucrose, Citrulline, Glycogen, Histidine HCL, Alanine, Threonine, Glutamic Acid, Lysine HCL, Alanine, Threonine, Glutamic Acid, Lysine HCL, Sodium Chloride, Sodium Cetearyl Sulfate, 1,2-Hexanediol, Phenoxyethanol.""","Gucoside, Cyclomethicone, SodiumLactate, ButyrospermumParki (Shea)Butter, Caprytic/CapricTriglyceride, Methyipropanediol Octyidodecanol, DicaprytylEther, TapiocaStarch, GlycerytStearate SE, HydrogenatedCoco-Glycerides, ArginineHCL, SodiumPCA, Dimethiconol, LacticAcid, ChondrusCrispus(Carrageenan) Camitine, CeramideNP, Mannitol, Serine, Sucrose, Citrulline Glycogen, HistidineHCL, Alanine, Threonine, GlutamicAcid, Lysine HCL, SodiumChioride, Sodium CetearylSulfate, 1, 2-Hexanediol Phenoxyethanol SSSSSEN Caution:Keepoutofreachof Ee. children.Forextemaluseonly 0 Avoidcontactwitheyes. Discontinueuseifirritationoccurs Questions2Comments EEC 1-800-227-4703 - Belersdorf MedeinMexico/Distributedby: BeleredorfinoWihonCT06897 ureg.TM.ofBeleredorfAG, Germeny NART60638",0.5909822866344605,14.4
+img019.jpg,"""Water (Aqua, Eau), Behentrimonium Chloride, Glycerin, Stearyl Alcohol, Stearamidopropyl Dimethylamine, Isopropyl Alcohol, Dimethicone, Polyquaternium-37, Lactic Acid, Propylene Glycol Dicaprylate/Dicaprate, Polyglyceryl-3 Caprate, Silicone Quaternium-22, Dicetyldimonium Chloride, Hydroxy-ethylcellulose, Sodium PCA, Propylene Clycol, Quaternium-80, Butyrospermum Parkii (Shea) Butter, Trimethylsiloxyamodimethicone, Panthenol, PPG-1 Trideceth-6, C11-15 Pareth-7, Disodium EDTA, Dipropylene Glycol, C12-16 Pareth-9, Trideceth-12, Magnessium Nitrate, Cocamidopropyl Betaine, Argania Spinosa Kernel Oil, Glycine Soja (Soybean) Oil, Theobroma Cacao (Cocoa) Seed Butter, Palmitamidopro-pyltrimonium Chloride, Hydrolyzed Soy Protein, Magnessium Chloride, Trisodium HEDTA, Acacia Dealbata Flower Extract, Citric Acid, Moonstone Extract, Fragrance (Parfum), Methylchloroisothiazolinone, Methylisothiazolinone, Phenoxyethanol, Sodium Benzoate, Glyoxal, Sodium Nitrate, Limonene.""","roarenfF) 4 ied inky RAT:
+eRe or) pes . . tet
+ne Li im a, . or, Pir
+oe x R i. aes . r
+as . fet
+- ra ay REWs. inal, 0 ne,, rw - wan ovis Py
+rn; aa nen aA,",0.8899176954732511,23.6
+img020.jpg,"""PPG-14 Butyl Ether, Cyclopentasiloxane, Stearyl Alcohol, Isopropyl Palmitate, Mineral Oil, Hydrogenated Castor Oil, PEG-8 Distearate, Fragrance (Parfum), Polyethylene, BHT, Alpha-Isomethyl Ionone, Benzyl Alcohol, Citronellol, Coumarin, Eugenol, Geraniol, Hexyl Cinnamal, Isoeugenol, Limonene, Linalool.""","PPG-14ButylEther, Cyclopentasiloxane StearylAlcohol, IsopropylPalmitate MineralOil, HydrogenatedCastorOil, PEG-8 Distearate, Fragrance(Parfum), Polyethylene, BHT, Alpha-Isomethyllonone, BenzyiAlcohol, Citronellol, Coumarin, Eugenol, Geraniol, Hexyl Cinnamal, Isoeugenol Limonene, Linalool Questionscailtol-tree1-966-334-7331 N) 64766335",0.21052631578947367,14.8
+img021.jpg,"""Water, Squalane, Glycerin, Pentylene Glycol, Polyglyceryl-2 Stearate, Glyceryl Stearate, Stearyl Alcohol, Hyaluronic Acid, Ceramide EOP, Ceramide NG, Ceramide NP, Ceramide AS, Ceramide AP, Carnosine, Hydrogenated Lecithin, Phytosterols, Caprylyl Glycol, Polyacrylate Crosspolymer-11, 1,2-Hexanediol""","PHARMACEUTICAL: SPECIALTIES, :INC..
+Rochester, MN 55901
+wes in USA wath select US. and",0.8833333333333333,44.0
+img022.jpg,"""Mineral Oil (Paraffinum Liquidum), Microcrystalline Wax (Cera Microcristallina), Copernicia Cerifera (Carnauba) Wax, Dimethicone, Theobroma Cacao (Cocoa) Seed Butter, Tocopherol, Helianthus Annuus (Sunflower) Seed Oil, Isopropyl Myristate, Zea Mays (Corn) Oil, Beta-Carotene (CI 40800), Fragrance (Parfum), Benzyl Benzoate.""","Liquidum), MicrocrystallineWax(Cera Microcristallina) sseeesCoperniciaCerifera(Carnauba)Wax, Dimethicone ' TheobromaCacao(Cocoa)SeedButter, Tocopherol om, HelianthusAnnuus (Sunflower)SeedOil, Ilsopropyl Bev Myristate, ZeaMays(Corn)Oil, Beta-Carotene(Cl 40800) Onnan Fragrance(Parfum), BenzylBenzoate GIpp)tBrowevs.Coe OTe Z)EnglewoodCiiffs, NJ.07632USA Obelis.A., BGanaredWohis53, 1090Brussela, Baiolum ' E.T.Browne(U.K.)Ltd., LoughtonIG10SFLU.K. Patmer'sCoemetics(RSA)12WalterPlaceDurban IMPORTADOR:E.T.BrowneMenico8.A.deCV BosquedeCinselos180, PPIOICludoddeMexico Mexico, C.P.11700RF.C.TBMO030629887 HechoenE.ULA.concomponentesnacionaleseimportados Made.in.USAwithdomesticandimportedcomponents 2023ET.BrowneDrugCo.in. ae ado atta",1.5292307692307692,9.2
+img023.jpg,"""Triisostearin, Hydrogenated Polyisobutene, Polyglyceryl-10 Pentaisostearate, Dextrin Palmitate, Ethyl-Hexyglycerin, Diethylhexyl Syringylidenemalonate, Fragrance (Parfum), Squalane, Simethicone, Caprylic/Capric Triglyceride, Butyrospermum Parkii (Shea Butter), Water (Aqua), Rcinus Communis (Castor) Seed Oil, Butylene Glycol, Glycerin, Tocopherol, Sodium Hyaluronate, Maltodextrin, Hydrogentaed Castor Oil, Lycium Chinese Fruit Extract, 1,2-Hexanediol, Calcium Pantothenate, Xanthan Gum, Urea, Caprylyl Glycol, Magnessium Lactate, Papain, Soluble Collagen, Potassium Lactae, Proline, Alanine, Serine, Magnessium Chloride, Sodium Citrate [+/-]: Titanium Doixide (CI 77891), Red 6 Lake (CI 15850), Yellow 6 Lake (CI 115985), Red 7 Lake (CI 15850) B81959G-2 Dist.""","POLYGLYCERYL-10PENTAISOSTEARATE, DEXTRINPALMITATE, ETHYL HEXYLGLYCERIN, DIETHYLHEXYLSYRINGYLIDENEMALONATE, FRAGRANCE (PARFUM), SQUALANE, SIMETHICONE, CAPRYLIC/CAPRICTRIGLYCERIDE BUTYROSPERMUMPARKI(SHEABUTTER), WATER(AQUA), RICINUS COMMUNIS(CASTOR)SEEDOll, BUTYLENEGLYCOL, GLYCERIN TOCOPHEROL, SODIUMHYALURONATE, MALTODEXTRIN, HYDROGENATED CASTORQIL, LYCUMCHINENSEFRUITEXTRACT, 12-HEXANEDIOL CALCIUMPANTOTHENATE, XANTHANGUM, UREA, CAPRYLYLGLYCOL MAGNESIUMLACTATE, PAPAIN, SOLUBLECOLLAGEN, POTASSIUM LACTATE, PROLINE, ALANINE, SERINE, MAGNESIUMCHLORIDE SODIUMCITRATE(+/-):TITANIUMDIOXIDE(C177897), RED6LAKE (Cl15850), YELLOW6LAKE(C 15985), RED7LAKE(C115850 GETREWARDS+",0.7509829619921363,13.7
+img024.jpg,"""Propylene Glycol, Aqua/Water/Eau, Sodium Stearate, Aloe Barbadensis Leaf Juice, Glyceryl Laurate, Humulus Lupulus (Hops) Extract, Helianthus Annuus (Sunflower) Seed Oil, Ascorbic Acid, Cymbopogon Flexuosus Oil.""","Stearate, Aloebarbadensisleafjuice, glyceryllaurate, Humuluslupulus (Hops)extract, Helianthusannuus(Sunflower)seedoil, ascorbicacid Cymbopogonflexuosusoil organic/biologique STOREATROOMTEMPERATURE/GARDERATEMPERATUREAMBIANTE DONOTUSEONBROKENSKIN.STOPUSEIFRASHORIRRITATIONOCCURS. KEEPOUTOFREACHOFCHILDREN./NEPASUTILISERSURLAPEAU, D'IRRITATION.GARDERHORSDELAPORTEEDES vo ERAFLEE.CESSERL'UTILISATIONENCAS D' ERUPTIONCUTANEEOU C3)",1.5943396226415094,14.2
+img025.jpg,""" Aqua/Water/Eau, Cocamidopropyl Hydroxysultaine, Sodium Methyl 2-Sulfolaurate, Sodium Lauroyl Methyl Isethionate, Disodium 2-Sulfolaurate, Glycerin, Ferngully Bio-Repair Blend (Chlorophyllin-Copper Complex, Sclerocarya Birrea Seed Oil, Psidium Guajava Seed Oil, Astrocaryum Murumuru Seed Buuter, Althaea Officinalis Flower Extract), Panthenol, Olea Europaea (Olive) Fruit Oil, Argania Spinosa Kernel Oil, Sodium Hyaluronate, Hydrolyzed Rice Protein, Allantoin, Hydrolyzed Barley Protein, Lactic Acid, Fragrance/Parfum, Guar Hydroxypropyltrimonium Chloride, Potassium Sorbate, Sodium Benzoate, Ethylhexyglycerin.""","ee)
+a aa
+ng as
+. . : :
+J, - x i bad 7 J i. % ' BS oy,; es; ' EE
+a % ah r a 5 . EEE : F rate ae, .
+. yt, MAS aan S Pi EEEEE
+Pe OM, by re My y a; oe
+Boars . S3i : . a
+e oa . - Zs ir i uN. - ' Bees ' ay : - 'f a, Bs EEE oc
+es f f or Yr wae. me 1g SN is 4 : eCD
+ae : er D. a eS 4 ar, a EE eC oxi) % a is 1 : e tee eo
+. eat ve sey : rH oN . : 7T)
+ti y y she iy aD: f SS
+rah ge ae. bay :; CO
+ff : ELeSOXBSY . owe: ia r-if, . ae 4% Ss 2s . a aa 4 Doe . F 2
+i tt any fale . 2S i, - G. p
+S- Chrc me eA x CY . ie . Ty 4 I a .'ee . hers oon (--)
+M3 2 oe Naar BE 7 2A SeSoeeS eR 97)
+t ak re nw r, oa yw - R wo oy EEEEEe ae
+1 yt '; Coy. X6 i 7a. : 4 hg aan oe : wl. So . - we n ' IEEE
+oN eens Cee, ae: row a
+. WY hy . re ae i: a, 5.0 meSy vs LOS . '
+w AS ee Ne Ww Rs fi AV Ee
+a Lee, YNSAESSY a PaamoeY fo% 2 4 eaas4 a F; 9 ve ae 7 os F . : ., Rat - t ag:; ch 9; 4 . J 'ohas) . AY ef ., . Pepe 5 awl
+Ae 5oeSSeee
+. 7, 7 Te yr. ' . BN 6; bre 7 an '; .
+: od, a, . yt By S bd .
+Aa : 'y Boe .ARseeS Rte y SE
+ws ' eS, o- - o 4 4 -, ied ts
+f a . ag : eae SS, : 2 Rae. 3 Paes or
+Nn : ( i) oF i 4 yosatat poy c .
+(Ff Ce2ieaeeaeeeSeae aT Ses Ry RY 77Wger . fiw La aN S; cL Merte-eeROTS
+H 4 SY i: Bk. CY ye . eo a Yow. N 4 x vt han ;MBBRRSERGg eRe wy
+ah lar. Sot y fo foe GEAR Sees 2: Boke ary a -
+Sa ep Stee BRP-or--'8 ayes aR a2
+rE BERNCE-ecee : aoe: RFWEASSB
+ied . - ) . . s tacetns aes 3
+e tie eee Coa ea A . a at
+ry . SIRS), a hoc ae iMoguO
+' y, 8 . 49 ' . Pre, is ra t
+. es Z . . J ss a Ax :e ry P) 8 . % x ex yes a 4 o ae a p Va oe
+- yoo, s ' Noa., : AN ig 3 r ' ak
+4 ae Bett x s Bs i 4 y +. -S
+D, . woos . aan adage fan 2e5B
+Y A wx el . KR bag Bnd Rn ty, x iy 4 if ss ar gee 5 vi / 5 r wa a % i 2 ka - Q
+. BYS r Ses t L(sto4 od Qs es
+fr 2) f3 SaaS i rang S. 1, FF
+ae) Bose a 8 ay SA ny Sasfte x; b andy A Z B
+we 4 : . ve, fi - . a t' eet . % D 4 .
+yy ANBPRE ees rors oan weg % SR wrens i
+x ' ss nS : . te an BS : 4 on in x : b y sy eo 2 +.
+5 Gan i . vw 5 ky, a val : or, . 4 5 . DAO : - a Ny a
+Pre CAEAREDate, t : das tee oF Fea aes st a B 2 Cen fa
+( SNe, eo s, Aes a ' he; t Lrertmeer i wets 4y
+y .,f . A Nl, . Ld d 4 . . er uw oN
+i Lo) UTOeanS - ae yi fsb . g youerlhw
+L . decaNoy e a PO aes Hod s
+4 Te ih ass P
+a NS tal - Pe 5 LPI
+he
+L, 7F
+- -
+1 ) a I Z I, td
+- .
+r I, om",3.2218597063621535,23.4
+img026.jpg,"""Water, Cyclopentasiloxane, Cyclohexasiloxane, Aloe Barbadensis Leaf Juice, Benzyl Alcohol, Sodium Chloride, Dipro-pylene Glycol, Poloxamer 182, Allantoin, Triptassium EDTA, Benzalkonium Chloride, Glycerin, Cucumis Sativus (Cucumber) Fruit Extract, Potassium Phosphate, Dipotassium Phosphate""","s, L
+eyemakeupwithoutany
+tugging, pullingorstinging
+Yourskinisleftfeelingcleanand
+freshwithnooilyresidue.Aloeand
+Cucumberextractssootheskin
+DermatologistDeveloped
+Touse:SHAKEWELL.Applywithcottonpad
+onclosedeyelids.Gentlyrinsewithwarmwater
+ngredients:water, cyclopentasiloxane, cyclohexasiloxane, ace
+larbadensisleafjuice, benzylalcohol, sodiumchloride, dpr0-
+pyeneglycol, poloxamer182, allantoin, tripotassiumEDTA
+terzalkoniumchloride, glycerin, cucumissativus(cucumbel
+ruttextract,potassiumphosphate,.dipotassiumphosphate
+QuestionsVisit DistibuiadBy
+Wway.neutrogena.com Fh SST
+agef80-4812EREuaiman,N0868
+Ov'sideUS,dialcollect 15
+215-273-8755 Jesi",1.4794520547945205,18.4
+img027.jpg,"""Water, Cetyl Alcohol, Behentrimonium Chloride, Stearyl Alcohol, Glycerin, Glycine Soja (Soybean) Oil, Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Panthenol (Pro-Vitamin B5), Biotin (Vitamin B7),  Hydrolyzed Corn Protein, Hydrolyzed Wheat Protein, Hydrolyzed  Soy Protein, Caprylic/Capric Triglyceride, Polyquaternium-55, Cetrimonium Chloride, Isopropyl Palmitate, Citric Acid, Ethylhexylglycerin, Isopropyl Alcohol, Phenoxyethanol, Fragrance, Benzyl Benzoate, Hexyl Cinnamal, Limonene, Linalool.""","Wey a
+we ave S as
+si, SUral foes
+Stoetere agtaee: hog3
+Saye pean .
+aS Ae; Lersaaik ly,, eR (rwfew , ' 'te . ae 7 ane
+af, re . r Sate We, A ne
+HE, a it Maes (Coie
+6 as S rey SpE ( vat eee Pre i 4 id 4
+Y . ; ' n / Peete Far 2 ey yt rie a t S . 7 a / Q : -
+fos '. -
+nan : . , io ae) fe olf aN Ss
+. : N : en J '
+1 au . 5 at
+Eas 2 a 2) i, S x
+hu TSeeLapxe se
+SoeeC :
+Sey: i
+oy: p-AY0f the. 4
+Poatf2'2-2 : yo Bese oo mz,
+oh mary st 4 3
+: S eee) f mee,, 4 y Ke a 1 a hens .
+Soto aD-
+we eae (eich Sanoh- , -",0.8431001890359168,19.9
+img028.jpg,"""Water, Caprylic/Capric Triglyceride, Cetyl Ethylhexanoate, Butylene Glycol, Dicaprylate/Dicaprate, Dimethicone, Methyl Trimethicone, Cetyl PEG/PPG-10/1 Dimethicone, Pentylene Glycol, Butylene Glycol, Silica, Sodium Chloride, Distreardimonium Hectorite, Niacinamide, Glycerin, Lauryl PEG-10 Tris (Trimethylsiloxy) Silylethyl Dimethicone, Phenoxyethanol, Sorbitan Isostearate, Triethoxycaprylylsilane, Caprylyl Glycol, Glyceryl Tribehenate/Isostearate/Eicosandioate, Aluminium Hydroxide, Ethylhexylglycerin, Disodium EDTA, Titanium Doixide, Iron Oxides, Mica""","CARGIRIVGLG, PRU, EPUTUALUR,, GUIYHIGA
+'TitaniumDioxide: tronOxides, Mica:-
+Distributedb -JOHNSON%JOHNSON CONSUMER ING, Skillman, NJ 08558.
+J8JCI2021MadeinKorea
+QuestionsCalltoll-free 800-480- 48120f215-273-8755 (collect).
+www.neutrogena.com.",0.8637992831541219,25.7
+img029.jpg,"""Water (EAU), Stearyl Alcohol, Fragrance (Parfum), Cetyl Alcohol,Trichilia Emetica (Mafura) Seed Butter, Cocos Nucifera (Coconut) Oil, Butyrospermum Parkii (Shea) Butter, Behentrimonium Chloride, Panthenol, Dicaprylyl Ether, Glycerin (Vegetable/Vegetale), Simmondsia Chinensis (Jojoba) Seed Oil, Adansonia Digitata (Baobab) Seed Oil, Hydrolyzed Rice Protein, Honey (Miel), Ficus Carica (Fig) Fruit/Leaf Extract, Aloe Barbadensis Leaf Juice, Tocopherol, Glycine Soja (Soybean) Oil, Tocopheryl Acetate, Hydroxyethylcellulose, Propanediol, Polysorbate 60, Disodium Phosphate, Caprylyl Glycol, Caprylhydroxamic Acid, Benzoic Acid""","4 Lae y eoge . Spay s hd e vay Sstotem
+Bisirinse-out-conditionecigstdintly.detangleswhile:infuyi
+Rairiwithintensemoisturandihirie.Blended.withMatere
+o rs mee, Geran . mmercr, gapnobabOils, Fig.Exirdetond:Fair-radeShea.Butterging
+wo. . Sogy.%, ees . Sey oi its eunt
+t:formulahelpsfo, ine is iat desoften dry, .daingg
+IayManageability:is: psy dving-hoir, .soft:Sabee
+ae t exe Yio rcs vas oD DE oi
+ae sconditioner throu ghinaieromiec o b.endsxLe Ov te, 'o- aS ue : wy ee f
+. 1
+te. ty Re, a ee y. 3 4 '
+. ay ce ref yoyt
+1, a SS
+MANUKA MAFURA FIG
+HONEY OlL, EXTRACT
+eg nace Fmhein2 . rac 2B pes .
+Beepens:wure(su), SEAgieameeFC-Parud).a
+reetA)RUTTER, BERENTRIMONIUMCHLORIDE, PANTHENOL, DKAPRILYUTSES
+r/eOElABLE/VEGETALE), SINMOMDSIA-CGINENSIS:(JO/OBA)SEEDOM, MtTeeS
+ws y ade . 4 Ss tEwt
+BUTeee)SEED.OILHYDROLYZED:RICEPROTEIN, HONEY(MIEL), FCUSCORRINES
+STrLeNCXIRACT, ALOEBARBADENSISLEAF-SUNCE, TOCOPHEROL, GLYCNESOJA(SOYESASTSS
+BEPCaeealeHYDROXYETHYLCELIULOSE,PROPANEDIOL,POLYSOREATE60,.N
+SVTATE,CAPRYLYLGLYCOL, CPRHYDROM2OD BENZOKAGD
+aes Oe /
+RocrtiedOrgonicingrodientMFaiTdeigredtent.... f
+Mae Lingreion mayvoryin SShehpeecaey,TossednoutFonilyforNZ
+Rec -Neverononimals, J Peo are )an
+Bei:PRODUCT:ENTERS:-TAG/EiRAaMAS Auesthagoucinywrit iy
+ia ATER. . ew, A; y ie a Ya (c a bis,
+Pom a",1.6964856230031948,20.9
+img030.jpg,"""Water (Aqua/Eau), Propanediol, Butylene Glycol, Methylpropanediol, Niacinamide, 1,2-Hexanediol, Betaine, Glyceryl Polymethacrylate, Glycerin, Chondrus Crispus Extract, Chlorella Vulgaris Extract, Saccharum Officinarum (Sugarcane) Extract, Alpha-Arbutin, Limnanthes Alba (Meadowfoam) Seed Oil, Macadamia Ternifolia Seed Oil, Allium Cepa (Onion) Bulb Extract, Butyrospermum Parkii (Shea) Butter, Centella Asiatica Leaf Extract, Allium Cepa (Onion) Skin Extract, Malachite Extract, Pentylene Glycol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Glucose, Ammonium Acryloyldimethyltau-rate/VP Copolymer, Tromethamine, Panthenol, Allantoin, Fructooligosaccharides, Fructose, Cellulose Gum, Madecassoside, Ethylhexylglycerin, Squalane, Succinic Acid, Hydrogenated Lecithin, Hydrogenated Polydecene, Triisostearin, Ceramide NP, Polyglyceryl-10 Laurate, Polyglyceryl-3 Methylglucose Distearate, Asiaticoside, Sodium Ascorbyl Phosphate, Tocopherol, Magnesium Ascorbyl Phosphate, Maltodextrin, Lecithin, Cyanocobalamin, Xanthan Gum""","27, Jeyakgongdan1-gil, 46, .Jeyakgongdan2-gil, Hyangnam-",0.9589442815249267,9.9

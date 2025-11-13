@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 1.0,
+  "ocr": {
+    "variant": "adp41-12_s4.5",
+    "polarity": "bin",
+    "psm": 12,
+    "mean_conf": 35.4,
+    "words": 130,
+    "full_text": "POMPRILIG/CAPMICCTNIOLY\n\nat.\n\nAIhedaxetRretPrrRa\n\nCETRIMONIUM:CHLORIDE;I\n\n.\n\n:\n\n-\n\n.\n\nSOPROPYLPALMITATE,CITRIC\n\nROPYLALCOHOL\n\nACIO;ETH\n\nY\n\nLHEXYLGLYCERIN;ISOP\n\n.\n\n:\n\n.\n\n.\n\n.\n\n:\n\n7.\n\nPHENOXYETHANOL,FRA\n\nRAN\n\nj\n\nC\n\nE,.B\n\nENZYLBENZOATE,HEXYL\n\nCINNAMAL,LIMONENE,LINALOOL\n\n.\n\n-\n\nMEDIATELY:KEEP\n\nINCASEOF.CONTACTWITHEYES,RINSEIM\n\n.\n\nBy\n\n5\n\n-\n\n.\n\n.\n\n:\n\n:\n\n.\n\n.\n\n-\n\nfy\n\n.\n\n.\n\n5\n\n5\n\npres\n\nEXT\n\nE\n\nOUTO\n\n.\n\nCHFROMCHILD\n\nan)\n\nca\n\nwat\n\n4,\n\nan\n\n0,\n\net  oa\n\nra,\n\nRNALUSEONLY.\n\nae\n\nMARCANTHONY.\n\nAS\n\nZZ\n\n-)\n\ncS\n\nLad\n\ny\n\n-\n\nMARCANTHO\n\nN\n\nY\n\nZ\n\nO\n\nVaughan, Onts\n\n10,\n\nO\n\n:\n\nRP.MSL;Suite\n\nV)\n\n27.U\n\npper Pem\n\n4\n\nes\n\nSSE,(...\n\n.\n\nMAD\n\n.\n\nEINCANADA\n\nWwravmarceantionycom\n\n.\n\n.\n\nse\n\n.\n\n1\n\nRes\n\nerser)\n\ncustom\n\n.\n\nrer\n\nfidscom\n\now                 :\n\nae\n\nNL\n\nmavbe\n\nen,\n\ny\n\na\n\nte\n\n.\n\n'        .         .\n\n(\n\nRUC\n\nY\n\nUL\n\nb\n\nFulUh\n\neetessbae.oFae      ee\n\n1G\n\nL\n\nMm\n"
+  },
+  "ingredients_block_guess": "cinnamyl, limonene, linalool"
+}

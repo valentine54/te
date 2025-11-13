@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": -2.0,
+  "ocr": {
+    "variant": "adp51-14_s5.5",
+    "polarity": "bin",
+    "psm": 12,
+    "mean_conf": 48.6,
+    "words": 49,
+    "full_text": "TOTVNILETYOOURTONVGries\n\nCover FX foundation for\n\nlong-lastingcoverage\n\nendezune.quantite\n\nequivalente:aundixssous-sur\n\nla.peau:propreet.hydratee\n\nINGREDIENTS'/INGREDIENTS:.\n\nCROSSPOLYMER,ISODODECANE,CAPRYLYL\n\nDiMETHICONE  OMETHICONENINYL DIMETHICONE\n\nMETHICONE, SUCA, ISOAMYL.LAURATE, DIMETHICONE\n\nCh OSSPOLYMER, POLYMETHYLSILSESQUIOXANE,\n\nHOYTR: METHYLOL HEXYLLACTONE CROSSPOLYME   R;\n\n1,2-HEXANEDIOL,CAPRYLYLGLYCOL,\n\nCAPRYUCICAPRIC TRIGLYCERDE, TOCOPHERYL\n\nACETATE,LAVANDULASTOECHASEXTRACT,\n\nTRIETHOXYCAPRYLYLSILANE,  TITANIUM DIOXIDE\n\n778N),RONOXIDES(Cl77491,;Ct77492,C177499\n\nI\n\nDIST..  BY/PAR ASBEAUTY GROUP,\n\na LLC.NY,NY100011RP.LECEUR,\n\nBULEVARDI21,00180HELSINKIFI\n\nPLAZA1,SALFORDM5Q 3UBUK\n\nMADEINITALY./FABRIQUEENITALIE\n\nWWW.COVERFX:COM\n\nqh\n\nXs\n"
+  },
+  "ingredients_block_guess": "crosspolymer, isodecane, caprylyl dimethicone omethiconeninyl dimethicone methicone, suca, ISOAMYL.LAURATE, dimethicone ch osspolymer, polymethylsilsesquioxane, HOYTR: methylal hexyllactone crosspolymer r; 1, 2-hexanediol, caprylylglycol, capryucicapric triglyceride, tocopheryl acetate, lavandulastoechasextract, triethoxycaprylylsilane, titanium dioxide 778N), RONOXIDES(Cl77491,; Ct77492, C177499 i"
+}

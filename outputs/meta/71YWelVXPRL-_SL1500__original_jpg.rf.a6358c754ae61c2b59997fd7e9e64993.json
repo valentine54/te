@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "adp51-14_s5.5",
+    "polarity": "bin",
+    "psm": 5,
+    "mean_conf": 19.5,
+    "words": 115,
+    "full_text": "3S         3\n58g   A aS     ham     l\nFEeES)S2'9     2\nSoY.Q   S s     wr\n+.95   siwXXs      A    (\noYo   23:8     oz\nx: Qs i  A2) W Ymne  .   S ant\n2.0   OsmBs   52\nSSeSRESS2e     :\nVw    Oo    RA    o2\nSsS69   YSefSa   l\nYa.    JeSS   ao    l\n--eseeamasiaesweososeSBowOWowTPOWTZOF8TODoDd\n     ry   .      --.   ---.  .  -               .                                       id\nSe              ,\nweek\n-   om.Y,      Sw.    ,;                              e   -      '\nBii2:L    PFS     4                             uso      ohh\ney     GILG,       07                                          :        -            aos\nte  Ve SS:   .e: aS 7S  -  M                                 id,  ae)  i   h ab\n02-S,     ys SS es   ,                                          ,   a,-y     res AS\nSBS                           aarotySea\nJ, Se: a S ay: 4  ie                           4  '\n,    E Ss ages  gt                                   cn          apovtlnnae\n"
+  },
+  "ingredients_block_guess": "3S 3\n58g a as ham l\nFEeES)S2'9 2\nSoY.Q s s wr\n+.95 siwxxs a (\noyo 23:8 oz\nx: qs i A2) w ymne . s ant\n2.0 osmbs 52\nSSeSRESS2e :\nvw oo ra o2\nSsS69 ysefsa l\nYa. jess ao l\n--eseeamasiaesweososeSBowOWowTPOWTZOF8TODoDd ry . --. ---. . - . id\nse, week\n- om.Y, Sw.,; e - '\nBii2:L pfs 4 uso ohh\ney gilg, 07 : - aos\nte ve SS: .e: as 7S - m id, ae) i h ab\n02-s, ys ss es,, a, -y res as\nsbs aarotysea\nj, Se: a s ay: 4 ie 4 ', e ss ages gt cn apovtlnnae"
+}

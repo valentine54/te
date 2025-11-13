@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "inv_otsu_s4.5",
+    "polarity": "bin",
+    "psm": 6,
+    "mean_conf": 29.1,
+    "words": 54,
+    "full_text": "DERMATOLOGISTTESTED\nINGREDIENTS:WATER,GLYCERIN,CETEARYLALCOHOL,PETROLATUM\nHIACINAMIDE,THEOBROMACACAD (COCOA SEED STEN MINERAL\nOIL,STEARICACID DIMETHICONE,  ROGENATEDVEGETABLEOIL\nCETEARETH-20,STEARETH-2,FRAGRANCE,ACRYLATES/C10-30ALKYL\nACRYLATECROSSPOLYMER,HYDROXYACETOPHENONE,BUTYROSPERMUM\nPARKI      JOJOBA    SODIUM     ARGININE\nAPRYLYL qLYCOL YOCOPHERYLACETATEt PHENOXYETHANOL\nCOUMARIN,UNALOOL,CARAMEL\n\nVITAMINBSTVITAMENE\nQuestionsorcommernts2         JERGENSisa\nJergensSkincareExperts          trademerkofKao Cop.\narealwaysatyourfingertips:    Oye ui Aine.\nWW,     ens.comoF                                                 U\n2ll1.800-742-8788                MaieUSAofUS8\n8270-0-401                          Importedingredients\neasevisit lerpens convpatentstodetermineif            with\ntheproductisprotectedbyanyUSpatents.     dallyu\nyo Wir,\n5Coom)3\na\n                                                       ee, ar\nod                                                  o\nDo100'282708,ase\n,\n"
+  },
+  "ingredients_block_guess": "easevisit lerpens convpatentstodetermineif with theproductisprotectedbyanyUSpatents. dallyu yo wir, 5Coom)3 a ee, ar od o Do100'282708, ase,"
+}

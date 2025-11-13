@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "inv_adp51-14_s3.5",
+    "polarity": "bin",
+    "psm": 12,
+    "mean_conf": 34.5,
+    "words": 61,
+    "full_text": "Directions:  Designed for: daily use Squeeze' Cleanser\n\newes\n\nintohandand massageover damp: skin;Rinse:\n\nthoroughly,Canbeusedless.frequentlyifdesired.\n\nINGREDIENTS:WATER,COCAMIDOPROPYLBETAINE,DISODIUM COCOAMPHODIACETAT,\n\nSUCERIY,c0cd-SLUCOSIDE, PANTHENOL(VITAMIN 85), TOCOPHERYL ACETATE(MRLINE,\n\nBANBUSA ARUNDINACEA STEMEXTRACT, SODIUM HYDROXIDE,SODIUM BENZOATE, SOU\n\nOTRATE,YANTHANGUM ,HELOTROPINE, PHENONYETHANOL, POLYOUATERNIUU10,\n\nPeet\n\nACRTLATES/C1C-30ALKVLACHYLATE CROSSPOLVAER, CITRICACO,SODIUMCHLOE,,\n\n2\n\nSOOM COCOA IPHOACETATE,MASKINGFRAGRANCE\n\n1\n\nDistibutedby.\n\n8\n\n0\n\nGaklerma Laboratories, LP\n\n0-0\n\nFortWorth,TX76177USA\n\nll\n\n89-1\n\nm\n\n3\n\n Atedenatsaetheproprtyofthtr\n\niw\n\nRepatiivgouners,\n\n;WetemGermany-\n\nnt\n\nearthed\n\na\n\nA\n\n/\n"
+  },
+  "ingredients_block_guess": "suceriy, c0cd-slucoside, PANTHENOL(VITAMIN 85), tocopheryl ACETATE(MRLINE, banbusa arundinacea STEMEXTRACT, sodium HYDROXIDE, sodium BENZOATE, sou"
+}

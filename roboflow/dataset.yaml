@@ -1,0 +1,13 @@
+train: C:/Users/Administrator/PycharmProjects/PythonProject1/roboflow/train/images
+val: C:/Users/Administrator/PycharmProjects/PythonProject1/roboflow/valid/images
+test: ../test/images
+
+nc: 2
+names: ['Cosmetic-Ingredients', 'product']
+
+roboflow:
+  workspace: ocrmodel-ulplv
+  project: segmentation-xhvpv-ooaf2
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ocrmodel-ulplv/segmentation-xhvpv-ooaf2/dataset/2

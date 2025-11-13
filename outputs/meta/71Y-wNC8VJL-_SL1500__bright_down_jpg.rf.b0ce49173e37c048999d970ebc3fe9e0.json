@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "inv_otsu_s4.5",
+    "polarity": "bin",
+    "psm": 6,
+    "mean_conf": 12.0,
+    "words": 37,
+    "full_text": "p::. -   5      rashorirritationoccurs.                    ,\nFlpyl21585fAsadoctrbetoreuseityoutiave\nmeloBd2skidneydisease\n pblieleellUswallowed,getmedicalhelporcontacta\na i     PoisonControlCenterrightaway.\nDirectionsapplytounderarmsonly\n\nSSS           .        .\nPomaf(nactiveingredients\n\nFOES 4ButyEterCysopentasoxane\naaffStearylAlcohol,IsopropylPalmitate\n\ntaeBMincral(il,HydrogenatedCastorOil,PEG-8\nrany)Listearate,Fragrance(Parfum),\naalfPolyethylene,BHT,Alpha-Isomethyllonone\nSeeBenzylAlcohol,Citronellol,Coumarin\n\ncasCUgenol,Geraniol,HexylCinnamal,\n\n1BtIsoeugenol,Limonene,Linalool\nfQuestionsCattot-free1-066-334-7331\n\n               64766335\n   ba   ;\na.\n;  WV  L                           j\n. l-      ,2\n"
+  },
+  "ingredients_block_guess": "fomes 4ButyEterCysopentasoxane aaffstearylalcohol, isopropylpalmitate taeBMincral(il, HydrogenatedCastorOil, peg-8 rany)Listearate, Fragrance(Parfum), aalfpolyethylene, bht, alpha-isomethyllonone seebenzylalcohol, citronellol, coumarin cascugenol, geraniol, hexylcinnamal, 1BtIsoeugenol, limonene, linalool fquestionscattot-free1-066-334-7331 64766335 ba; a.; wv l j . l-, 2"
+}

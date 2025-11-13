@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "adp51-14_s3.5",
+    "polarity": "bin",
+    "psm": 6,
+    "mean_conf": 11.4,
+    "words": 42,
+    "full_text": "enterright'awa\nDirections\nWetface.          .         seiecageptavspeegnsnvanaaten\n+Dispenseproductintohandsandmassege-gently.\nontofaceandneck, avoiding thedelicate'eve-ared..\nCovertheentireaffectedarea.withathinlayer\nandrinsethoroughlywith.warm:water, one:to\nthreetimes.daily\nBecauseexcessivedryingoftheskin inayoccur,\nstartwithone.applicationdaily,-then-gradually\nincreasetotwo.orthreetimesdailyifneededor\nasdirectedby'a.doctor.\nFbothersomedrynessorpeelingoccurs;reduce',\napplicationtoonce-a'dayor.everyotherday;'\nInactiveIngredients:Water(Aqua),Gyoen\nSodiumnCi4-16OlefinSulfonate,Cocpmidopropyt\nHydroxysultaine,Betaine,SodiumChloride;Cucumis:\nSsinus(Cucumbe FruitWater,SodumHyeluronate,:\nCentellaAsiaticaExtract, Malpighis Emarginiata:\n(Acerola)FruitExtract,;SodiumBenzoate\nButyleneGlycol,Potassium Sorbate,Copryy Gest\n1,2-Hexanedial,SodiumHydroxide,Citric'Acid,\nEthythexylelycerin,Phenioxyethanol\nDienburadby-Paach%Liy,Ine\nBOW40ibSreest\nMoorYosWY 10918\nWISE          fan)\nteenage    g''18000021052\n"
+  },
+  "ingredients_block_guess": "SodiumnCi4-16OlefinSulfonate, cocpmidopropyt hydroxysultaine, betaine, sodiumchloride; Cucumis: Ssinus(Cucumbe FruitWater, SodumHyeluronate, : CentellaAsiaticaExtract, malpighis Emarginiata: (Acerola)FruitExtract,; sodiumbenzoate ButyleneGlycol, potassium Sorbate, copryy gest 1, 2-Hexanedial, SodiumHydroxide, Citric'Acid, Ethythexylelycerin, phenoxyethanol dienburadby-Paach%Liy, ine BOW40ibSreest mooryoswy 10918 wise fan) teenage g''18000021052"
+}

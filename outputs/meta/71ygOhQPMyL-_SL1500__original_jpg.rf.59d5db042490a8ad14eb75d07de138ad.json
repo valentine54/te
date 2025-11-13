@@ -1,0 +1,12 @@
+{
+  "deskew_angle_deg": 0.0,
+  "ocr": {
+    "variant": "adp51-14_s3.5",
+    "polarity": "bin",
+    "psm": 11,
+    "mean_conf": 54.8,
+    "words": 28,
+    "full_text": "TitaniumDioxide;lronOxides,Mica.\n\nCiIWdIUIUale,AIUTTUIT iesN UAIUG,CUIYSICAYIQUG,WioVululltCUTA,\n\nDistributedby:JOHNSON% JOHNSON CONSUMER INC.  Skillman,  NJ 08558\n\nJXJCI2021MadeinKorea\n\nQuestions2Calltoll- free 800- 480- 4812 or 215- 273- 8755 (collect).\n\nWA. Neutrogena, com.\n\nil\n\n86800'16024\n\nmee,\n"
+  },
+  "ingredients_block_guess": "ciiwdiuiuale, aiuttuit iesn uaiug, cuiysicayiqug, wiovululltcuta,"
+}
